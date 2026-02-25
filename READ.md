@@ -1,0 +1,1 @@
+The goal of the project was to create a clear, story-telling and user-friendly dashboard that would allow management to track key project information in one place, including project status, timelines, and utilisation data.
